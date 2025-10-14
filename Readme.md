@@ -2,7 +2,7 @@
 
 Streamix is a production-ready backend for a YouTube-style video platform, focused on user auth, media uploads, and secure API design. This repository contains only the backend (no UI). It is built with Express, MongoDB (Mongoose), Cloudinary for media storage, and JWT-based authentication.
 
-- **Repo**: [Lavish-code/Streamix____YouTube-style-video-streaming-platform-](https://github.com/Lavish-code/Streamix____YouTube-style-video-streaming-platform-/)
+- **Repo**: [Lavish-code/Streamix](https://github.com/Lavish-code/Streamix/)
 - **Author**: Lavish Yadav
 - **License**: MIT
 
@@ -65,7 +65,7 @@ public/
 
 2) Clone and install
 ```bash
-git clone https://github.com/Lavish-code/Streamix____YouTube-style-video-streaming-platform-.git
+git clone https://github.com/Lavish-code/Streamix.git
 cd Streamix____YouTube-style-video-streaming-platform-
 npm install
 ```
