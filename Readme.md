@@ -11,7 +11,7 @@ Streamix is a production-ready backend for a YouTube-style video platform, focus
 ### Features
 - **User authentication**: Register, login, logout, refresh tokens
 - **JWT security**: Access and refresh tokens with cookie support
-- **Profile management**: Update account info, avatar upload
+- **Profile management**: Update account info, avatar upload, cover image upload
 - **Cloud storage**: Upload images/videos to Cloudinary
 - **Scalable data models**: Users, Videos, Subscriptions
 - **Pagination-ready videos**: Aggregate paginate plugin installed
@@ -142,6 +142,11 @@ All user routes are under `/api/v1/users`.
 - PATCH `/update-avatar` (auth required)
   - Multipart form-data: `avatar` (file, required)
   - Uploads new avatar to Cloudinary and removes previous one (best effort).
+
+- PATCH `/update-coverImage` (auth required)
+  - Multipart form-data: `coverImage` (file, required)
+  - Uploads new cover image to Cloudinary and removes previous one (best effort).
+  - Alias also available: `/update-cover-image` if you prefer kebab-case.
 
 Auth notes:
 - Send `Authorization: Bearer <accessToken>` header or rely on httpOnly cookies set by the server.
