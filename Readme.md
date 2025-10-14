@@ -66,7 +66,7 @@ public/
 2) Clone and install
 ```bash
 git clone https://github.com/Lavish-code/Streamix.git
-cd Streamix____YouTube-style-video-streaming-platform-
+cd Streamix
 npm install
 ```
 
